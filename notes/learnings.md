@@ -7,3 +7,8 @@ docker-compose:	One file that starts several containers together (your app and t
 PostgreSQL:	A popular database that stores data in tables.
 pgvector: A Postgres add-on that stores embeddings and finds "similar meaning" items. You'll learn embeddings on Day 3.
 .env file: A private file for passwords and keys. Never upload it to GitHub.
+
+Day-02
+
+We validated CVE IDs with a pattern and used a timeout and HTTPS.
+Later, text inside records could contain hidden instructions aimed at the AI (prompt injection). The CISA feed is trusted, but when you add other sources (like NVD descriptions), the same rule applies.

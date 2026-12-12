@@ -226,3 +226,4 @@ __marimo__/
 *.pem
 *.key
 data/raw/
+data/processed/
