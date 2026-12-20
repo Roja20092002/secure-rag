@@ -25,6 +25,8 @@ services:
         condition: service_healthy
     volumes:
       - ./app:/code/app
+    environment:
+      HF_HUB_OFFLINE: "1"
 
 volumes:
   pgdata:
