@@ -14,9 +14,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install tools
-        run: |
-          pip install -r requirements.txt
-          pip install ruff pip-audit
+        run: pip install ruff pip-audit
       - name: Lint (style and common bugs)
         run: ruff check .
       - name: Dependency vulnerability scan

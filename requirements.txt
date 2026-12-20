@@ -4,3 +4,6 @@ psycopg[binary]
 
 #uvicorn is the server that runs FastAPI.
 #psycopg lets Python talk to Postgres.
+
+pgvector
+sentence-transformers
